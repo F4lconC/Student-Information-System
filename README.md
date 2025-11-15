@@ -25,64 +25,6 @@ A comprehensive web-based student information management system built with **Nod
 - **SQL Server** (with `SISDatabase.bak` restored)
 - A SQL Server user with credentials: `sisUser` / `123456`
 
-## 🚀 Installation
-
-### 1. Clone the Repository
-```bash
-git clone https://github.com/yourusername/Student-Information-System.git
-cd Student-Information-System
-```
-
-### 2. Install Backend Dependencies
-```bash
-npm install
-```
-
-### 3. Install Frontend Dependencies
-```bash
-cd frontend
-npm install
-cd ..
-```
-
-### 4. Database Setup
-
-- **Restore the database**: Restore `SISDatabase.bak` to your SQL Server instance
-- **Create database user**: 
-  ```sql
-  CREATE LOGIN sisUser WITH PASSWORD = '123456'
-  CREATE USER sisUser FOR LOGIN sisUser
-  GRANT CONTROL ON DATABASE::StudentInformationSystem TO sisUser
-  ```
-
-### 5. Configure Database Connection
-
-Edit `/backend/db-connection/db-connection.js` and update the server name on line 7:
-
-```javascript
-const config = {
-    user: 'sisUser',
-    password: '123456',
-    server: 'YOUR_SERVER_NAME', // Update this with your SQL Server name
-    database: 'StudentInformationSystem',
-    authentication: {
-        type: 'default'
-    },
-    options: {
-        encrypt: true,
-        trustServerCertificate: true
-    }
-};
-```
-
-### 6. Start the Application
-
-```bash
-npm start
-```
-
-The application will run on `http://localhost:5500`
-
 ## 📂 Project Structure
 
 ```
@@ -161,27 +103,5 @@ If port 5500 is busy, modify in `backend/app.js`:
 app.listen(YOUR_PORT_HERE)
 ```
 
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to:
-1. Fork the repository
-2. Create a feature branch
-3. Commit your changes
-4. Push to the branch
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the ISC License - see `package.json` for details.
-
-## 👤 Author
-
-Created with ❤️ by [Your Name]
-
-## 📧 Contact
-
-For questions or support, please contact: [your-email@example.com]
-
----
 
 **Note**: This is an educational project. For production use, implement proper authentication, input validation, and security measures.

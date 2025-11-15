@@ -1,0 +1,138 @@
+@import 'general-styles';
+
+$border-color: gray;
+
+.select-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 12px 32px;
+
+
+    p {
+        font-size: 15pt;
+        margin-right: 20px;
+    }
+
+    .select {
+        max-width: 640px;
+        text-wrap: nowrap;
+        flex: 1;
+        display: flex;
+        justify-content: space-between;
+        position: relative;
+        color: white;
+        height: 34px;
+        font-size: 17pt;
+        text-align: left;
+        background-color: $dark-bg;
+        border: 1px solid $border-color;
+        border-radius: 6px;
+        padding: 8px 6px;
+        cursor: pointer;
+        width: 100px;
+    
+        .selected {
+            margin-left: 28px;
+        }
+    
+        .down-icon {
+            margin-left: auto;
+            width: 16px;
+            transition: transform 0.2s;
+        }
+        
+        .options {
+            display: none;
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 40px;
+            font-size: 14.3pt;
+            background-color: rgb(3, 3, 6);;
+            border-radius: 12px;
+            transform: display 0.3s;
+    
+            .option {
+    
+                padding: 12px 16px;
+                border-radius: 12px;
+                transform: background-color 0.15s;
+    
+                &:hover {
+                    background-color: $bg;        
+                }
+            }
+        }
+    }
+}
+
+hr {
+    height: 1px;
+    margin: 4px 32px;
+    margin-bottom: 44px;
+    margin-top: 64px;
+    background-color: white;
+    border: none
+}
+
+.table-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .exams-table {
+
+        border-collapse: collapse;
+
+        thead {
+            background-color: $dark-bg;
+            font-size: 15pt;
+            text-wrap: nowrap;
+
+            * {
+                border: 1px solid gray;
+            }
+
+            th {
+                padding: 4px 64px;
+                height: 40px;
+            }
+        }
+
+        tbody {
+            background-color: $bg;
+            font-size: 16pt;
+            text-align: center;
+
+            * {
+                border: 1px solid gray;
+            }
+
+            tr {
+
+                td {
+                padding: 4px 24px;
+
+                .enter-note-button {
+                    background-color: $green;
+                    color: white;
+                    font-size: 11pt;
+                    width: 100px;
+                    border: 1px solid white;
+                    border-radius: 6px;
+                    cursor: pointer;
+                    transition: background-color 0.15s;
+
+                    &:hover {
+                        background-color: rgba($color: $green, $alpha: 0.7);
+                        }
+                    
+                    &:active {
+                        background-color: rgba($color: $green, $alpha: 0.5);
+                    }
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,112 @@
+@import 'general-styles';
+
+
+.page-info-text {
+    font-size: 28pt;
+    margin-top: 100px;
+    margin-bottom: 0;
+    margin-left: 40px;
+}
+
+hr {
+    height: 1px;
+    margin: 4px 32px;
+    margin-bottom: 80px;
+    background-color: white;
+    border: none
+}
+
+.table-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 32px;
+
+    .exams-table {
+        flex: 1;
+        border-collapse: collapse;
+
+        thead {
+            background-color: $dark-bg;
+            font-size: 13pt;
+            text-wrap: nowrap;
+
+            * {
+                border: 1px solid gray;
+            }
+
+            th {
+                padding: 4px 64px;
+                height: 40px;
+
+                &:last-child {
+                    padding: 0;
+                }
+            }
+        }
+
+        tbody {
+            background-color: $bg;
+            font-size: 12pt;
+            height: 50px;
+            text-align: center;
+
+            * {
+                border: 1px solid gray;
+            }
+
+            tr {
+
+                td {
+                padding: 4px 24px;
+                
+                &:last-child {
+                    padding: 0;
+                }
+
+                .note-input {
+                    background-color: transparent;
+                    height: 28px;
+                    max-width: 28px;
+                    margin: 9px;
+                    background-color: white;
+                    color: $bg;
+                    text-align: center;
+                    font-size: 13pt;
+                    width: 100px;
+                    border: 1px solid white;
+                    border-radius: 6px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.submit-button-container {
+
+        display: flex;
+        justify-content: flex-end;
+
+        .submit-button {
+            background-color: $green;
+            transition: background-color 0.15s;
+            color: white;
+            font-size: 14pt;
+            padding: 6px 12px;
+            margin-right: 40px;
+            margin-top: 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            
+
+            &:hover {
+                background-color: rgba($green, 0.7);
+            }
+
+            &:active {
+                background-color: rgba($green, 0.5);
+            }
+        }
+    }

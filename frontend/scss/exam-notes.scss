@@ -1,0 +1,80 @@
+@import 'general-styles';
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.select-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+label {
+    font-size: 15pt;
+    margin: 0 20px;
+}
+
+select {
+    font-family: 'Times New Roman', Times, serif;
+    padding: 12px 120px;
+    border: 1px solid black;
+    font-size: 20pt;
+    background-color: $bg;
+    color: white;
+    border-radius: 6px;
+}
+option {
+    font-size: 12pt;
+}
+
+.exam-notes-text {
+    font-size: 28pt;
+    margin-top: 100px;
+    margin-bottom: 0;
+    margin-left: 32px;
+}
+
+hr {
+    height: 1px;
+    margin: 4px 32px;
+    margin-bottom: 44px;
+    background-color: white;
+    border: none
+}
+
+.table-container {
+
+    display: flex;
+
+    .notes-table {
+        
+        flex: 1;
+        border-collapse: collapse;
+
+        .header-row {
+            background-color: $dark-bg;
+            font-size: 18pt;
+
+            * {
+                border: 1px solid gray;
+                padding: 10px 16px;
+            }
+        }
+
+        .note-row {
+            background-color: $bg;
+            font-size: 16pt;
+            text-align: center;
+
+            * {
+                border: 1px solid gray;
+                padding: 10px 16px;
+            }
+
+            .class-name {
+                text-align: left;
+            }
+        }
+    }
+}

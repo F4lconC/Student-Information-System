@@ -1,0 +1,60 @@
+@import 'general-styles';
+
+
+
+.welcome-text {
+    font-size: 44pt;
+    font-weight: bold;
+    margin: 0;
+}
+
+
+.personal-info-text {
+    font-size: 28pt;
+    margin-top: 144px;
+    margin-bottom: 0;
+}
+
+hr {
+    height: 1px;
+    width: 100%;
+    margin: 4px 0px;
+    background-color: white;
+    border: none
+}
+
+.personal-info-container {
+    
+    display: flex;
+    flex-wrap: wrap;
+    
+
+    .one-info-container{
+        flex: 1;
+        margin: 20px 40px;
+
+        .info-description-text {
+            font-size: 14pt;
+            margin-bottom: 0;
+            margin-left: 4px;
+        }
+
+        .info-text {
+            min-width: 240px;
+            max-width: 440px;
+            margin-top: 0;
+            font-size: 16px;
+            color: rgba($color: #fff, $alpha: 0.85);
+            border: none;
+            background-color: $dark-bg;
+            padding: 10px 16px;
+            border-radius: 8px;
+
+        }
+    }
+}
+
+
+
+
+

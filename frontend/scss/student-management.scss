@@ -1,0 +1,23 @@
+@import 'shared-admin-styles';
+
+.table-container {
+    table {
+        tbody {
+            tr {
+                .num {
+                    width: 100px;
+                }
+                .major{
+                    min-width: 160px;
+                }
+                .email {
+                    min-width: 200px;
+                }
+                .enroll-date {
+                    max-width: fit-content;
+                }
+                
+            }
+        }
+    }
+}

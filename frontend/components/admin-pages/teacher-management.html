@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../../styles/student-management.css">
+</head>
+<body>
+    <p class="page-info-text">Student Management</p>
+    <hr>
+
+    <div class="search-container">
+        <p class="by-text">By</p>
+        <div class="select">
+            <div class="selected">Id</div>
+            <img src="../../images/icons/down-icon.svg" class="down-icon">
+            <div class="options">
+                <div class="option" data-value="id">Id</div>
+                <div class="option" data-value="first_name">Name</div>
+                <div class="option" data-value="sex">Sex</div>
+                <div class="option" data-value="studying_year">Year</div>
+                <div class="option" data-value="major">Major</div>
+            </div>
+        </div>
+        
+        <input type="text" placeholder="Search" class="search-input">
+        <button class="search-button">
+            <img src="../../images/icons/search-icon.svg" alt="Srch" class="search-icon">
+        </button>
+    </div>
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Id</th>
+                    <th>Name</th>
+                    <th>Last Name</th>
+                    <th>Sex</th>
+                    <th>Major</th>
+                    <th>E-mail</th>
+                    <th>Password</th>
+                    <th>Edit</th>
+                    <th>Delete</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><input class="id" type="text" value="200709350" disabled></td>
+                    <td><input class="name" type="text" value="Mikail" disabled></td>
+                    <td><input type="text" value="Tal" disabled></td>
+                    <td><input type="text" class="sex" value="Male" disabled></td>
+                    <td><input type="text" class="major" value="Computer Engineering" disabled></td>
+                    <td><input type="text" class="enroll_date" value="20-8-22" disabled></td>
+                    <td><input type="text" class="email" value="james.fischer22@mit.edu.tr" disabled></td>
+                    <td><input type="text" class="password" value="james123" disabled></td>
+                    <td><button class="button-edit"><img src="../../images/icons/edit-icon.svg" alt="edit"></button></td>
+                    <td><button class="button-delete"><img src="../../images/icons/delete-icon.svg" alt="delete"></button></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

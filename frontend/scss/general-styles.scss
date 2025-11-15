@@ -1,0 +1,6 @@
+@import 'variables';
+
+body {
+    padding-top: $navbar-height + 10px;
+    padding-left: $sidebar-width + 10px;
+}

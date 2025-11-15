@@ -1,0 +1,241 @@
+@import 'general-styles';
+
+$border-color: gray;
+
+body {
+    color: white;
+}
+
+
+.page-info-text {
+    font-size: 28pt;
+    margin-top: 100px;
+    margin-bottom: 0;
+    margin-left: 32px;
+}
+
+hr {
+    height: 1px;
+    margin: 4px 32px;
+    margin-bottom: 44px;
+    background-color: white;
+    border: none
+}
+
+.search-container {
+
+
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    margin: 0 32px;
+    margin-bottom: 32px;
+    
+    .by-text {
+        font-size: 16pt;
+        margin-right: 4px;
+    }
+
+    .select {
+        display: flex;
+        justify-content: center;
+        position: relative;
+        color: white;
+        height: 34px;
+        font-size: 17pt;
+        text-align: center;
+        background-color: $dark-bg;
+        border: 1px solid $border-color;
+        border-radius: 6px;
+        padding: 8px 6px;
+        cursor: pointer;
+        width: 100px;
+
+        .selected {
+            margin: auto;
+        }
+
+        .down-icon {
+            margin-left: auto;
+            width: 16px;
+            transition: transform 0.2s;
+        }
+        
+        .options {
+            display: none;
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 40px;
+            font-size: 14.3pt;
+            background-color: rgb(3, 3, 6);;
+            border-radius: 12px;
+            transform: display 0.3s;
+
+            .option {
+
+                padding: 12px 16px;
+                border-radius: 12px;
+                transform: background-color 0.15s;
+
+                &:hover {
+                    background-color: $bg;        
+                }
+            }
+        }
+    }
+
+    .search-input {
+        flex: 1;
+        height: 34px;
+        min-width: 360px;
+        width: 0;
+        color: white;
+        font-size: 15pt;
+        background-color: $dark-bg;
+        border: 1px solid $border-color;
+        border-radius: 6px;
+        padding: 8px 16px;
+    }
+    
+    .search-button {
+        height: 52px;
+        background-color: $bg;
+        border: 1px solid $border-color;
+        border-radius: 6px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 8px 10px;
+        cursor: pointer;
+        transition: background-color 0.15s;
+
+        &:hover {
+            background-color: rgba($color: $dark-bg, $alpha: 0.85);
+        }
+
+        &:active {
+            background-color: rgba($color: $bg, $alpha: 0.7);
+        }
+
+        .search-icon {
+            flex: 0;
+            width: 26px;
+            margin: 0;
+        }
+    }
+}
+
+.table-container {
+
+    display: flex;
+
+    table {
+        flex: 1;
+        max-width: 1800px;
+        min-width: 100px;
+        margin-right: 32px;
+        margin-left: 32px;
+        width: 0;
+        text-align: center;
+        border-collapse: collapse;
+        text-wrap: nowrap;
+
+        thead {
+            background-color: $dark-bg;
+            font-size: 13pt;
+            
+            tr {
+                th {
+                border: 1px solid gray;
+                border-radius: 12px;
+                padding: 8px 12px;
+                }
+            }
+        }
+
+        tbody {
+            background-color: $bg;
+            font-size: 11pt;
+
+            * {
+                border: 1px solid gray;
+            }
+
+            tr {
+                
+                padding: 0;
+                input {
+                    text-align: center;
+                    min-width: 64px;
+                    max-width: 300px;
+                    width: 0;
+                    height: auto;
+                    padding: 8px 12px;
+                    height: 28px;
+                    margin: 0;
+                    background-color: transparent;
+                    border: none;
+                    color: white;
+                    font-size: 11pt;
+                }
+
+                button {
+                    margin-right: auto;
+                    margin-left: auto;
+                    width: 28px;
+                    height: 28px;
+                    border: none;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    transform: background-color 0.15s;
+                    cursor: pointer;
+                    background-color: $green;
+
+                    img {
+                        flex: 0;
+                        width: 18px;
+                        border: none;
+                    }
+                }
+
+                .button-edit {
+                    background-color: $yellow;
+
+                    :hover {
+                        background-color: rgba($yellow, 0.85);
+                    }
+
+                    :active {
+                        background-color: rgba($yellow, 0.70);
+                    }
+                }
+
+                .button-ok {
+
+                    display: none;
+                    &:hover {
+                        background-color: rgba($green, 0.85);
+                    }
+
+                    &:active {
+                        background-color: rgba($green, 0.70);
+                    }
+                }
+                
+                .button-delete {
+                    background-color: $red;
+
+                    :hover {
+                        background-color: rgba($red, 0.85);
+                    }
+
+                    :active {
+                        background-color: rgba($red, 0.70);
+                    }
+                }
+            }
+        }
+    }
+}

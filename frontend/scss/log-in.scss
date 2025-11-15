@@ -1,0 +1,63 @@
+@import url('./variables.scss');
+$item-widths: 232px;
+
+body {
+    background-image: url('../images/background/uni-cropped.svg');
+    background-size: cover;
+    background-position: bottom;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.left-section-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    right: 0px;
+    height: 100vh;
+    background-color: $bg-less-opacity;
+    margin: 0;
+    top: 0;
+    padding: 0 100px;
+}
+
+.log-in-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.num-input, .password-input {
+    flex: 1;
+    width: $item-widths;
+    padding: 12px 12px;
+    font-size: 15px;
+    border: 2px solid rgba(0, 0, 0, 0.28);
+    border-radius: 12px;
+    margin: 8px 0;
+}
+
+.logo-and-text-img {
+    width: 312px;
+    margin-bottom: 140px;
+
+}
+
+.log-in-button {
+    width: 280px; //32 for padding on inputs
+    padding: 12px 16px;
+    font-size: 18px;
+    border: 1px solid black;
+    color: white;
+    background-color: $button-color;
+    border-radius: 28px;
+    margin-top: 40px;
+    cursor: pointer;
+    transform: background-color 0.15s;
+    margin-bottom: 168px;
+}
+
+.log-in-button:hover {
+    background-color: rgb(130, 10, 25);
+}

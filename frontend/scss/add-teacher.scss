@@ -1,0 +1,84 @@
+@import 'general-styles';
+
+.add-student-text {
+    font-size: 28pt;
+    margin-top: 100px;
+    margin-bottom: 0;
+    margin-left: 32px;
+}
+
+hr {
+    height: 1px;
+    margin: 4px 32px;
+    margin-bottom: 44px;
+    background-color: white;
+    border: none
+}
+
+.student-information-container {
+    
+    .input-container {
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        align-content: flex-start;
+        align-items: flex-start;
+
+        .one-information-container{
+            flex: 1;
+            display: flex;
+            justify-content: flex-start;
+            flex-direction: column;
+            margin: 20px 40px;
+            padding: 0;
+            min-width: 240px;
+            max-width: 440px;
+
+            .info-text {
+                font-size: 14pt;
+                margin: 0;
+                margin-left: 4px;
+            }
+
+            .info-input {
+                flex: 1;
+                margin: 0;
+                font-size: 16px;
+                color: rgba($color: #fff, $alpha: 0.85);
+                border: 1px solid rgb(155,155,255);
+                background-color: $dark-bg;
+                padding: 10px 16px;
+                border-radius: 8px;
+
+            }
+        }
+    }
+
+    .submission-success-info {
+        background-color: $green;
+        text-align: center;
+        padding: 2px 0;
+        font-size: 12pt;
+        margin: 24px 40px;
+        border-radius: 6px;
+    }
+
+    .button-container {
+        display: flex;
+        justify-content: right;
+
+        .submit-button {
+            flex: 0;
+            text-wrap: nowrap;
+            background-color: $button-color;
+            border: none;
+            border-radius: 12px;
+            color: white;
+            padding: 10px 30px;
+            font-size: 17pt;
+            margin-right: 64px;
+        
+        }
+    }
+}

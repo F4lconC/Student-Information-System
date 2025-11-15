@@ -1,0 +1,68 @@
+@import 'general-styles';
+
+p {
+    color: red;
+    margin: 12px 12px;
+}
+
+.credit-rapport {
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    text-align: center;
+    padding: 30px;
+    font-size: 15pt;
+    margin: 56px 32px;
+    margin-bottom: 10px;
+}
+
+.class-tables-container {
+
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+
+    .class-table {
+
+        flex: 1;
+        width: 0;
+        min-width: 600px;
+        max-width: 964px;
+        margin: 32px;
+        text-align: center;
+        border-collapse: collapse;
+
+        td {
+            border-collapse: collapse;
+        }
+
+        th {
+            font-size: 13pt;
+            background-color: $table-brown;
+            height: 42px;
+            padding: 8px;
+            border: 1px solid gray;
+        }
+
+        .semester-name {
+            background-color: $table-blue;
+            height: 80px;
+            border: none;
+            border-top-left-radius: 12px;
+            border-top-right-radius: 12px;
+            font-size: 20pt;
+        }
+
+        td {
+            border: 1px solid gray;
+            height: 50px;
+            padding: 0 20px; 
+            background-color: rgb(15, 15, 35);
+            
+            .table-checkbox {
+                scale: 1.24;
+            }
+        }
+    }
+}

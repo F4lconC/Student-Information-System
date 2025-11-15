@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../../styles/student-management.css">
+</head>
+<body>
+    <p class="student-management-text js-page-name" style="background-color: black;">Student Management</p>
+    <hr>
+
+    <div class="search-container">
+        <p class="by-text">By</p>
+        <div class="select">
+            <div data-value="id" class="selected js-selected">Id</div>
+            <img src="../../images/icons/down-icon.svg" class="down-icon">
+            <div class="options js-options">
+            </div>
+        </div>
+        
+        <input type="text" placeholder="Search" class="search-input">
+        <button class="search-button">
+            <img src="../../images/icons/search-icon.svg" alt="Srch" class="search-icon">
+        </button>
+        <button class="new-button">
+            <img src="../../images/icons/new-icon.jpg" class="new-button-icon">
+            <p class="new-button-text">Create New</p>
+        </button>
+    </div>
+    <div class="table-container">
+        <table>
+            <thead class="js-header">
+                <tr>
+
+                </tr>
+            </thead>
+            <tbody>
+                <tr class="empty-row">
+                    <td><input class="num" type="text" disabled></td>
+                    <td><input class="name" type="text" disabled></td>
+                    <td><input type="text" disabled></td>
+                    <td><input type="text" class="sex" disabled></td>
+                    <td><input type="text" class="studying-year" disabled></td>
+                    <td><input type="text" class="major" disabled></td>
+                    <td><input type="text" class="enroll_date" disabled></td>
+                    <td><input type="text" class="email" value="@mit.edu.tr" disabled></td>
+                    <td><input type="text" class="password" value="" disabled></td>
+                    <td><button class="button-edit"><img src="../../images/icons/edit-icon.svg" alt="edit"></button></td>
+                    <td><button class="button-delete"><img src="../../images/icons/delete-icon.svg" alt="delete"></button></td>
+                </tr>
+                <tr>
+                    <td><input class="num js-num" type="text" value="220209092" disabled></td>
+                    <td><input class="name" type="text" value="James" disabled></td>
+                    <td><input type="text" value="Fischer" disabled></td>
+                    <td><input type="text" class="sex" value="Male" disabled></td>
+                    <td><input type="text" class="studying_tear" value="2" disabled></td>
+                    <td><input type="text" class="major" value="Computer Engineering" disabled></td>
+                    <td><input type="text" class="enroll_date" value="20-8-22" disabled></td>
+                    <td><input type="text" class="email" value="james.fischer22@mit.edu.tr" disabled></td>
+                    <td><input type="text" class="password" value="james123" disabled></td>
+                    <td><button class="button-edit js-button-edit"><img src="../../images/icons/edit-icon.svg" alt="edit"></button><button  class="button-ok js-button-ok"><img src="../../images/icons/ok-icon.svg" alt="ok"></button></td>
+                    <td><button class="button-delete"><img src="../../images/icons/delete-icon.svg" alt="delete"></button></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <script type="module" src="../../js/admin-pages/admin-pages.js"></script>
+</body>
+</html>

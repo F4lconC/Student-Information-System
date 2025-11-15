@@ -1,0 +1,87 @@
+@import 'general-styles';
+
+
+.class-schedules-text {
+    font-size: 28pt;
+    margin-top: 44px;
+    margin-bottom: 0;
+    text-align: center;
+}
+
+hr {
+    height: 1px;
+    margin: 4px 48px;
+    background-color: white;
+    border: none
+}
+
+
+.schedules-table-container {
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    .schedules-table {
+        flex: 1;
+        width: 0;
+        min-width: 512px;
+        max-width: 1088px;
+        margin: 16px 32px;
+        border-collapse: collapse;
+        border: none;
+        
+        
+
+        .table-header {
+            background-color: rgb(3, 3, 116);
+            height: 88px;
+            border-top-left-radius: 12px;
+            border-top-right-radius: 12px;
+            font-size: 18pt;
+            text-align: right;
+            padding: 0 8%;
+        }
+
+        .lecture-row {
+            background-color: rgb(16, 26, 51);
+            height: 56px;
+            text-align: center;
+            vertical-align: center;
+
+            .lecture-name {
+                border: 1px solid gray;
+                border-left: none;
+                transform: background-color 0.15s;
+                text-align: start;
+                padding-left: 16px;
+
+                &:hover {
+                    background-color: rgba(16, 26, 51, 0.8);
+                }
+            }
+
+            .lecture-time {
+                border: 1px solid gray;
+                transform: background-color 0.15s;
+                
+
+                &:hover {
+                    background-color: rgba(16, 26, 51,  0.8);
+                }
+            }
+
+            .lecture-classroom {
+                border: 1px solid gray;
+                border-right: none;
+                transform: background-color 0.15s;
+
+                &:hover {
+                    background-color: rgba(16, 26, 51, 0.8);
+                }
+            }
+        }
+    }
+    
+}
+

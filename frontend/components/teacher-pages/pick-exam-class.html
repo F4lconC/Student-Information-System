@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../../styles/pick-exam-class.css">
+</head>
+<body>
+
+    <div class="select-container">
+        <p>Select Class: </p>
+        <div class="select js-select">
+            <div data-value="" class="selected js-selected"></div>
+            <img src="../../images/icons/down-icon.svg" class="down-icon js-down-icon">
+            <div class="options js-options">
+                <div class="option js-option" data-value="11111">Data Strutcures and algorithms</div>`
+            </div>
+        </div>
+    </div>
+
+    <hr>
+    <div class="table-container">
+        <table class="exams-table js-exams-table">
+            <thead>
+                <th>Exam Name</th>
+                <th>Magnitude</th>
+                <th>Average Note</th>
+                <th>Student Count</th>
+                <th>Enter Note</th>
+            </thead>
+            <tbody class="js-table-body">
+
+            </tbody>
+        </table>
+    </div>
+    <div class="new-exam-button-container">
+        <button class="new-exam-button js-new-exam-button">Create New Exam</button>
+    </div>
+    <div class="new-exam-button-container">
+        <button class="new-exam-button js-grade-button  ">Give Grades</button>
+    </div>
+    <script src="../../js/teacher-pages/exam-note.js"></script>
+</body>
+</html>

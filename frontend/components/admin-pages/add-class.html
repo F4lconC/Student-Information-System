@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../../styles/add-class.css">
+</head>
+<body>
+    <p class="add-text">Add Class</p>
+    <hr>
+    <form action="/submit/class" method="POST" class="student-information-container">
+        <div class="input-container">
+            <div class="one-information-container">
+                <p class="info-text">Name:</p>
+                <input type="text" class="info-input" name="name" required>
+            </div>
+            <div class="one-information-container">
+                <p class="info-text">Year:</p>
+                <input type="text" class="info-input" name="year" required>
+            </div>
+            <div class="one-information-container">
+                <p class="info-text">Major:</p>
+                <input type="text" class="info-input" name="major" required>
+            </div>
+            <div class="one-information-container">
+                <p class="info-text">Semester:</p>
+                <input type="text" class="info-input" name="semester" required>
+            </div>
+            <div class="one-information-container">
+                <p class="info-text">Id:</p>
+                <input type="text" class="info-input" name="id">
+            </div>
+            <div class="one-information-container">
+                <p class="info-text">ECTS:</p>
+                <input type="text" class="info-input" name="ects">
+            </div>
+            <div class="one-information-container">
+                <p class="info-text">Type:</p>
+                <input type="text" class="info-input" name="type">
+            </div>
+            <div class="one-information-container"></div>
+            <div class="one-information-container"></div>
+
+        </div>
+        <p class="submission-success-info">
+            Class successfully added. 
+        </p>
+        <div class="button-container">
+        <button type="submit" class="submit-button">Add Class</button>
+        </div>
+    </form>
+    
+</body>
+</html>
